@@ -1,7 +1,12 @@
-# Initial investigations
-Using `bluetoothctl`, `gatttool` and `hcitool` ([bluez](http://www.bluez.org/)) you can get information about the board,
+# Reverse Engineering
 
-## Board info
+## ScoreBuddy
+Using the [ScoreBuddy](https://www.unicornsmartboard.com/smartboard/scorebuddy.html/) app we can get a general understanding about how the board works. Opening the app will connect to the board. Then we can start a match, which will enable throw notifications. Throwing darts will the be visible in the app, and after three throws, pressing the button will move to the next player.
+
+## Board Deep Dive
+To get more detailed information about the board, we need to interact directly with the board via bluetooth. Which can be done using `bluetoothctl`, `hcitool`, `gatttool` ([bluez](http://www.bluez.org/)), and `Wireshark` 
+
+### Board info
 ```
 # [joofunn Dartboard]# info
 # Device 5C:F8:21:8D:A7:8E (public)
@@ -22,7 +27,7 @@ Using `bluetoothctl`, `gatttool` and `hcitool` ([bluez](http://www.bluez.org/)) 
 #         AdvertisingFlags:
 ```
 
-## Services
+### Services
 Multiple services are exposed by the board
 [[/images/bluetoothctl_services.png|bluetoothctl services]]
 ```
@@ -35,7 +40,7 @@ Multiple services are exposed by the board
 ```
 `fff0` is the one used for scoring, and the one to focus on
 
-## Characteristics
+### Characteristics
 There are also many characteristics exposed by the board
 ```
 # handle: 0x0002, char properties: 0x02, char value handle: 0x0003, uuid: 00002a00-0000-1000-8000-00805f9b34fb
@@ -66,5 +71,38 @@ There are also many characteristics exposed by the board
 ```
 `fff1` and `fff2` are the ones we are interested in, as they belong to the scoring service listed above.
 
-## bluetoothctl Example
+### Setup
+To be able to get notifications for each throw the following needs to be done
+1. Connect to the board
+2. Enable listening mode (Write `0x03` (high) to `fff2`)
+    * This will also switch the LEDs in the button from red to green
+    * Writing `0x02` (low) will disable the listening mode
+3. Subscribe to throw notifications
+4. Throwing darts on the board will now emit events containing binary values for score and multiplier like the following
+    ```
+    10 01 // Single 10
+    05 03 // Triple five
+    0f 00 // Single 15
+    ...
+    ``` 
+
+### bluetoothctl Example
+Here is an example showing how to enable throw notifications using `bluetoothctl`, and throwing some darts. Make sure to replace `<UUID> ` with the `uuid` of your board.
+
+```
+# Connecting
+bluetoothctl
+connect <UUID>
+select-attribute /org/bluez/hci0/dev_<UUID>/service/0010/char0014
+write 0x03
+select-attribute /org/bluez/hci0/dev_<UUID>/service10/char0011
+notify on
+// Notifications should now be coming in for each dart thrown
+
+# Disconnecting
+back
+disconnect
+```
+
+#### Example 
 [[/images/bluetoothctl_example.gif|bluetoothctl example]]
