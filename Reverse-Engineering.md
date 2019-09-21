@@ -1,5 +1,3 @@
-# Reverse Engineering
-
 ## ScoreBuddy
 Using the [ScoreBuddy](https://www.unicornsmartboard.com/smartboard/scorebuddy.html/) app we can get a general understanding about how the board works. Opening the app will connect to the board. Then we can start a match, which will enable throw notifications. Throwing darts will the be visible in the app, and after three throws, pressing the button will move to the next player.
 
