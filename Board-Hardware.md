@@ -9,8 +9,19 @@ Batteries and button is connected to the board via connectors as seen below
 [[/images/connectors.JPG|Board Connectors]]
 
 ## Button
-Button contains of two red LEDs, two green LEDs, and a button
+Button consists of two red LEDs, two green LEDs, and a button. The shell also has a small magnet which allows you to magnetize the darts when inserting the tip of a dart
 [[/images/button_closeup.png|Button Closeups]]
+
+### LED Colors
+Button LEDs will light up to indicate the status of the board
+* Off
+    * Board is off
+* Blinking Red
+    * Board is in discovery mode, waiting to be connected
+* Red
+    * Client is connected to the board
+* Green
+    * Throw notifications are enabled
 
 ### Internals
 The button is screwed into the backside of the board with two small screws. Removing those makes it possible to pull the button out. You can then also push the whole blue cylinder with the button shell out on the frontside of the board
