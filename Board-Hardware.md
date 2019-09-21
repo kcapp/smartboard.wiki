@@ -10,7 +10,7 @@ Batteries and button is connected to the board via connectors as seen below
 
 ## Button
 Button contains of two red LEDs, two green LEDs, and a button
-[[/images/button_closeups.JPG|Button Closeups]]
+[[/images/button_closeups.png|Button Closeups]]
 
 ### Internals
 The button is screwed into the backside of the board with two small screws. Removing those makes it possible to pull the button out. You can then also push the whole blue cylinder with the button shell out on the frontside of the board
