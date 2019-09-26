@@ -25,4 +25,9 @@ Button LEDs will light up to indicate the status of the board
 
 ### Internals
 The button is screwed into the backside of the board with two small screws. Removing those makes it possible to pull the button out. You can then also push the whole blue cylinder with the button shell out on the frontside of the board
+[[/images/button_internal_front.png|Button Inside]]
 [[/images/button_connector1.JPG|Button Connector]]
+
+### Shell
+[[/images/button_shell_front.png|Button Shell Front]]
+
