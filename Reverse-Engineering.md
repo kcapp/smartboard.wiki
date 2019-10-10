@@ -91,6 +91,7 @@ Here is an example showing how to enable throw notifications using `bluetoothctl
 # Connecting
 bluetoothctl
 connect <UUID>
+menu gatt
 select-attribute /org/bluez/hci0/dev_<UUID>/service/0010/char0014
 write 0x03
 select-attribute /org/bluez/hci0/dev_<UUID>/service10/char0011
