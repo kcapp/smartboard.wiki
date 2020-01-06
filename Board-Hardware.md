@@ -1,5 +1,5 @@
 ## Board
-Backside of the board can easily be removed by unscrewing the screws along the edge of the board, as well as three screws in the middle of the board. Make sure to also remove the main unit by loosening the two clips on each side and popping it out. 
+Backside of the board can easily be removed by unscrewing the screws along the edge of the board, as well as three screws in the middle of the board. Make sure to also remove the main unit by loosening the two clips on each side and popping it out.
 This will expose the electronics of the board, as well as connectors for the batteries and button.
 [[/images/board.JPG|Board]]
 [[/images/board_closeup.JPG|Board Closeup]]

@@ -1,0 +1,261 @@
+[joofunn Dartboard:/service0022/char0028]# info
+Device A0:E6:F8:32:F5:F9 (public)
+        Name: joofunn Dartboard
+        Alias: joofunn Dartboard
+        Paired: no
+        Trusted: no
+        Blocked: no
+        Connected: yes
+        LegacyPairing: no
+        UUID: Generic Access Profile    (00001800-0000-1000-8000-00805f9b34fb)
+        UUID: Generic Attribute Profile (00001801-0000-1000-8000-00805f9b34fb)
+        UUID: Device Information        (0000180a-0000-1000-8000-00805f9b34fb)
+        UUID: Battery Service           (0000180f-0000-1000-8000-00805f9b34fb)
+        UUID: Unknown                   (0000fff0-0000-1000-8000-00805f9b34fb)
+        Modalias: bluetooth:v000Dp0000d0110
+
+
+[joofunn Dartboard:/service0022/char0026]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0023
+[joofunn Dartboard:/service0022/char0023]# attribute-info
+Characteristic - Unknown
+        UUID: 0000fff1-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022
+        Value:
+  0d 00                                            ..
+        Notifying: yes
+        Flags: notify
+
+[joofunn Dartboard:/service0022/char0028]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0026
+[joofunn Dartboard:/service0022/char0026]# attribute-info
+Characteristic - Unknown
+        UUID: 0000fff2-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022
+        Flags: write
+
+[joofunn Dartboard:/service0022/char0026]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0028
+[joofunn Dartboard:/service0022/char0028]# attribute-info
+Characteristic - Unknown
+        UUID: 0000fff3-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022
+        Flags: read
+        Flags: write
+
+
+
+[CHG] Device A0:E6:F8:32:F5:F9 Connected: yes
+Connection successful
+[NEW] Primary Service
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0008
+        00001801-0000-1000-8000-00805f9b34fb
+        Generic Attribute Profile
+[NEW] Primary Service
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        0000180a-0000-1000-8000-00805f9b34fb
+        Device Information
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000a
+        00002a23-0000-1000-8000-00805f9b34fb
+        System ID
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000c
+        00002a24-0000-1000-8000-00805f9b34fb
+        Model Number String
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000e
+        00002a25-0000-1000-8000-00805f9b34fb
+        Serial Number String
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0010
+        00002a26-0000-1000-8000-00805f9b34fb
+        Firmware Revision String
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0012
+        00002a27-0000-1000-8000-00805f9b34fb
+        Hardware Revision String
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0014
+        00002a28-0000-1000-8000-00805f9b34fb
+        Software Revision String
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0016
+        00002a29-0000-1000-8000-00805f9b34fb
+        Manufacturer Name String
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0018
+        00002a2a-0000-1000-8000-00805f9b34fb
+        IEEE 11073-20601 Regulatory Cert. Data List
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char001a
+        00002a50-0000-1000-8000-00805f9b34fb
+        PnP ID
+[NEW] Primary Service
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022
+        0000fff0-0000-1000-8000-00805f9b34fb
+        Unknown
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0023
+        0000fff1-0000-1000-8000-00805f9b34fb
+        Unknown
+[NEW] Descriptor
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0023/desc0025
+        00002902-0000-1000-8000-00805f9b34fb
+        Client Characteristic Configuration
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0026
+        0000fff2-0000-1000-8000-00805f9b34fb
+        Unknown
+[NEW] Characteristic
+        /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0028
+        0000fff3-0000-1000-8000-00805f9b34fb
+        Unknown
+[CHG] Device A0:E6:F8:32:F5:F9 UUIDs: 00001800-0000-1000-8000-00805f9b34fb
+[CHG] Device A0:E6:F8:32:F5:F9 UUIDs: 00001801-0000-1000-8000-00805f9b34fb
+[CHG] Device A0:E6:F8:32:F5:F9 UUIDs: 0000180a-0000-1000-8000-00805f9b34fb
+[CHG] Device A0:E6:F8:32:F5:F9 UUIDs: 0000180f-0000-1000-8000-00805f9b34fb
+[CHG] Device A0:E6:F8:32:F5:F9 UUIDs: 0000fff0-0000-1000-8000-00805f9b34fb
+[CHG] Device A0:E6:F8:32:F5:F9 ServicesResolved: yes
+[CHG] Device A0:E6:F8:32:F5:F9 Modalias: bluetooth:v000Dp0000d0110
+
+
+
+
+[joofunn Dartboard:/service0009/char0014]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000a
+[joofunn Dartboard:/service0009/char000a]# attribute-info
+Characteristic - System ID
+        UUID: 00002a23-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char000a]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000a
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000a Value:
+  f9 f5 32 00 00 f8 e6 a0                          ..2.....
+  f9 f5 32 00 00 f8 e6 a0                          ..2.....
+
+[joofunn Dartboard:/service0009/char000a]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000c
+[joofunn Dartboard:/service0009/char000c]# attribute-info
+Characteristic - Model Number String
+        UUID: 00002a24-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char000c]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000c
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000c Value:
+  44 61 72 74 62 6f 61 72 64 20 28 42 72 29        Dartboard (Br)
+  44 61 72 74 62 6f 61 72 64 20 28 42 72 29        Dartboard (Br)
+
+[joofunn Dartboard:/service0009/char000c]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000e
+[joofunn Dartboard:/service0009/char000e]# attribute-info
+Characteristic - Serial Number String
+        UUID: 00002a25-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char000e]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000e
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char000e Value:
+  41 30 30 30 30 30 30 30                          A0000000
+  41 30 30 30 30 30 30 30                          A0000000
+
+[joofunn Dartboard:/service0009/char000e]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0010
+[joofunn Dartboard:/service0009/char0010]# attribute-info
+Characteristic - Firmware Revision String
+        UUID: 00002a26-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char0010]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0010
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0010 Value:
+  56 32 2e 30 30                                   V2.00
+  56 32 2e 30 30                                   V2.00
+
+[joofunn Dartboard:/service0009/char0010]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0012
+[joofunn Dartboard:/service0009/char0012]# attribute-info
+Characteristic - Hardware Revision String
+        UUID: 00002a27-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char0012]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0012
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0012 Value:
+  56 32 2e 30 30                                   V2.00
+  56 32 2e 30 30                                   V2.00
+
+[joofunn Dartboard:/service0009/char0012]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0014
+[joofunn Dartboard:/service0009/char0014]# attribute-info
+Characteristic - Software Revision String
+        UUID: 00002a28-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Value:
+  56 32 2e 30 30                                   V2.00
+        Flags: read
+[joofunn Dartboard:/service0009/char0014]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0014
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0014 Value:
+  56 32 2e 30 30                                   V2.00
+  56 32 2e 30 30                                   V2.00
+
+[joofunn Dartboard:/service0009/char0014]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0016
+[joofunn Dartboard:/service0009/char0016]# attribute-info
+Characteristic - Manufacturer Name String
+        UUID: 00002a29-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char0016]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0016
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0016 Value:
+  6a 6f 6f 66 75 6e 6e                             joofunn
+  6a 6f 6f 66 75 6e 6e                             joofunn
+
+[joofunn Dartboard:/service0009/char0016]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0018
+[joofunn Dartboard:/service0009/char0018]# attribute-info
+Characteristic - IEEE 11073-20601 Regulatory Cert. Data List
+        UUID: 00002a2a-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char0018]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0018
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char0018 Value:
+  fe 00 65 78 70 65 72 69 6d 65 6e 74 61 6c        ..experimental
+  fe 00 65 78 70 65 72 69 6d 65 6e 74 61 6c        ..experimental
+
+[joofunn Dartboard:/service0009/char0018]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char001a
+[joofunn Dartboard:/service0009/char001a]# attribute-info
+Characteristic - PnP ID
+        UUID: 00002a50-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009
+        Flags: read
+[joofunn Dartboard:/service0009/char001a]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char001a
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0009/char001a Value:
+  01 0d 00 00 00 10 01                             .......
+  01 0d 00 00 00 10 01                             .......
+
+
+[joofunn Dartboard:/service0022/char0023/desc0025]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0026
+[joofunn Dartboard:/service0022/char0026]# attribute-info
+Characteristic - Unknown
+        UUID: 0000fff2-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022
+        Flags: write
+
+[joofunn Dartboard:/service0022/char0026]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0028
+[joofunn Dartboard:/service0022/char0028]# attribute-info
+Characteristic - Unknown
+        UUID: 0000fff3-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022
+        Flags: read
+        Flags: write
+[joofunn Dartboard:/service0022/char0028]# read
+Attempting to read /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0028
+[CHG] Attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0028 Value:
+  00                                               .
+  00                                               .
+
+[joofunn Dartboard:/service0008]# select-attribute /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022/char0023
+[joofunn Dartboard:/service0022/char0023]# attribute-info
+Characteristic - Unknown
+        UUID: 0000fff1-0000-1000-8000-00805f9b34fb
+        Service: /org/bluez/hci0/dev_A0_E6_F8_32_F5_F9/service0022
+        Value:
+  0d 00                                            ..
+        Notifying: no
+        Flags: notify

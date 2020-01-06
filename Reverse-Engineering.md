@@ -2,7 +2,10 @@
 Using the [ScoreBuddy](https://www.unicornsmartboard.com/smartboard/scorebuddy.html/) app we can get a general understanding about how the board works. Opening the app will connect to the board. Then we can start a match, which will enable throw notifications. Throwing darts will the be visible in the app, and after three throws, pressing the button will move to the next player.
 
 ## Board Deep Dive
-To get more detailed information about the board, we need to interact directly with the board via bluetooth. Which can be done using `bluetoothctl`, `hcitool`, `gatttool` ([bluez](http://www.bluez.org/)), and `Wireshark` 
+To get more detailed information about the board, we need to interact directly with the board via bluetooth. Which can be done using `bluetoothctl`, `hcitool`, `gatttool` ([bluez](http://www.bluez.org/)), and `Wireshark`
+
+There are currently two different version of the board. The code in this repository supports both version of the board, as they are announcing the same services.
+For more indepth information about each version see [Version 1](https://github.com/kcapp/smartboard/wiki/Smartboard-V1) and [Version 2](https://github.com/kcapp/smartboard/wiki/Smartboard-V2)
 
 ### Board info
 ```
@@ -82,7 +85,7 @@ To be able to get notifications for each throw the following needs to be done
     05 03 // Triple five
     0f 00 // Single 15
     ...
-    ``` 
+    ```
 
 ### bluetoothctl Example
 Here is an example showing how to enable throw notifications using `bluetoothctl`, and throwing some darts. Make sure to replace `<UUID> ` with the `uuid` of your board.
@@ -103,5 +106,5 @@ back
 disconnect
 ```
 
-#### Example 
+#### Example
 [[/images/bluetoothctl_example.gif|bluetoothctl example]]
