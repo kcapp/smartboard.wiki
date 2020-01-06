@@ -1,7 +1,7 @@
-# Smartboard V1
 Raw dump of board data from `bluetoothctl` can be found [here](https://github.com/kcapp/smartboard/wiki/docs/smartboard_v1_dump.txt)
 
 ## Board Info
+```
 Device XX:XX:XX:XX:XX:XX (public)
 	Name: joofunn Dartboard (B)
 	Alias: joofunn Dartboard (B)
@@ -16,11 +16,12 @@ Device XX:XX:XX:XX:XX:XX (public)
 	UUID: Battery Service	        (0000180f-0000-1000-8000-00805f9b34fb)
 	UUID: Unknown		            (0000fff0-0000-1000-8000-00805f9b34fb)
 	Modalias: bluetooth:v000Dp0000d0110
+```
 
 ### Version
-Firmware Version: 1.0
-Hardware Version: 1.0
-Software Version: 1.0
+* Firmware Version: 1.0
+* Hardware Version: 1.0
+* Software Version: 1.0
 
 ## Attributes
 | Name                                        | Type            | ID                            | GUID                                 |
