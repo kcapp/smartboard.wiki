@@ -3,19 +3,19 @@ Raw dump of board data from `bluetoothctl` can be found [here](https://github.co
 ## Board Info
 ```
 Device XX:XX:XX:XX:XX:XX (public)
-	Name: joofunn Dartboard (B)
-	Alias: joofunn Dartboard (B)
-	Paired: no
-	Trusted: no
-	Blocked: no
-	Connected: yes
-	LegacyPairing: no
-	UUID: Generic Access Profile    (00001800-0000-1000-8000-00805f9b34fb)
-	UUID: Generic Attribute Profile (00001801-0000-1000-8000-00805f9b34fb)
-	UUID: Device Information	    (0000180a-0000-1000-8000-00805f9b34fb)
-	UUID: Battery Service	        (0000180f-0000-1000-8000-00805f9b34fb)
-	UUID: Unknown		            (0000fff0-0000-1000-8000-00805f9b34fb)
-	Modalias: bluetooth:v000Dp0000d0110
+    Name: joofunn Dartboard (B)
+    Alias: joofunn Dartboard (B)
+    Paired: no
+    Trusted: no
+    Blocked: no
+    Connected: yes
+    LegacyPairing: no
+    UUID: Generic Access Profile    (00001800-0000-1000-8000-00805f9b34fb)
+    UUID: Generic Attribute Profile (00001801-0000-1000-8000-00805f9b34fb)
+    UUID: Device Information        (0000180a-0000-1000-8000-00805f9b34fb)
+    UUID: Battery Service           (0000180f-0000-1000-8000-00805f9b34fb)
+    UUID: Unknown                   (0000fff0-0000-1000-8000-00805f9b34fb)
+    Modalias: bluetooth:v000Dp0000d0110
 ```
 
 ### Version
