@@ -18,6 +18,9 @@ Device XX:XX:XX:XX:XX:XX (public)
     Modalias: bluetooth:v000Dp0000d0110
 ```
 
+## Board
+[[/images/smartboard_v2.png|Smartboard Version 2]]
+
 ### Version
 * Firmware Version: 2.0
 * Hardware Version: 2.0
