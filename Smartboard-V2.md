@@ -6,30 +6,33 @@ Raw dump of board data from `bluetoothctl` can be found [here](https://github.co
 **P/N**: 79700
 
 ## Hardware
+Front of a V2 board
 [[/images/v2/v2_front.png|Smartboard Version 2]]
 
 ### Newer model
-[[/images/v2/v2_internals_closeup_2.png|Board V2 Internals]]
+Close up of the internals of a V2 board
+[[/images/v2/v2_internals_closeup_2.jpg|Board V2 Internals]]
 
 ### Older model
-[[/images/v2/v2_internals_closeup.png|Board V2 Internals]]
+Close up of the internals of a (older) V2 board
+[[/images/v2/v2_internals_closeup.jpg|Board V2 Internals]]
 
 ## Button
 Button consist of a magnetizer to allow magnetizing the darts before throwing, a single green LED and the actual button
-[[/images/v2/v2_button_closeup.png|Button Closeups]]
+[[/images/v2/v2_button_closeup.jpg|Button Closeups]]
 
 ### LED
 * Off
     * Board is off
 * Rapid double blink
     * Board is in discovery mode, waiting to be connected
-    [[/images/v2/v2_button_connecting.png|Button Connecting]]
+    [[/images/v2/v2_button_connecting.gif|Button Connecting]]
 * Solid
     * Client is connected to the board
-    [[/images/v2/v2_button_connected.png|Button Connected]]
+    [[/images/v2/v2_button_connected.jpg|Button Connected]]
 * Slow long blink
     * Throw notifications are enabled
-    [[/images/v2/v2_button_throw_enabled.png|Button Connected]]
+    [[/images/v2/v2_button_throw_enabled.gif|Button Connected]]
 
 ## Software
 ```

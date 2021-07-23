@@ -6,7 +6,9 @@ Raw dump of board data from `bluetoothctl` can be found [here](https://github.co
 **P/N**: 79700
 
 ## Hardware
+Front of a V1 board after heavy use (missing the plastic numbers)
 [[/images/v1/v1_front.jpg|Smartboard Version 1]]
+Back / Inside of the board, showing the connection to the button as well as battery connectors
 [[/images/v1/v1_back.jpg|Board]]
 
 ## Connectors
@@ -30,7 +32,7 @@ Button LEDs will light up to indicate the status of the board
 
 ### Internals
 The button is screwed into the backside of the board with two small screws. Removing those makes it possible to pull the button out. You can then also push the whole blue cylinder with the button shell out on the frontside of the board
-[[/images/v1/v1_button_internal_front.png|Button Inside]]
+[[/images/v1/v1_button_internals_front.png|Button Inside]]
 [[/images/v1/v1_button_connector.jpg|Button Connector]]
 
 ### Shell
