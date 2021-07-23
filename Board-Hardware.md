@@ -38,4 +38,4 @@ Here is the inside of a V2 board which has longer power cable soldered on. It al
 [[/images/v2/v2_internals_hardwired.jpg|Soldered on power]]
 
 Example of a power adapter which easily can power the board
-[[/images/example_power_adapter|Example External Power Adapter]]
+[[/images/example_power_adapter.jpg|Example External Power Adapter]]
