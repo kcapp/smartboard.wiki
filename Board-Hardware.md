@@ -1,33 +1,28 @@
 ## Board
-Backside of the board can easily be removed by unscrewing the screws along the edge of the board, as well as three screws in the middle of the board. Make sure to also remove the main unit by loosening the two clips on each side and popping it out.
+
+There exists multiple versions of the smartboard, see
+* [Smartboard V1 (B100)](https://github.com/kcapp/smartboard/wiki/Smartboard-V1)
+* [Smartboard V2 (BD100)](https://github.com/kcapp/smartboard/wiki/Smartboard-V2)
+
+### Teardown (all models)
+Backside of the board can easily be removed by unscrewing the screws along the edge of the board, as well as three screws in the middle of the board.
+
+For `V1` make sure to also remove the main unit by loosening the two clips on each side and popping it out.
+
+
 This will expose the electronics of the board, as well as connectors for the batteries and button.
-[[/images/board.JPG|Board]]
-[[/images/board_closeup.JPG|Board Closeup]]
 
-## Connectors
-Batteries and button is connected to the board via connectors as seen below
-[[/images/connectors.JPG|Board Connectors]]
+### Bluetooth Chip (CC2541)
+All boards seems to use the same [Texas Instruments CC2541 Bluetooth LE](https://www.ti.com/product/CC2541) chip.
 
-## Button
-Button consists of two red LEDs, two green LEDs, and a button. The shell also has a small magnet which allows you to magnetize the darts when inserting the tip of a dart
-[[/images/button_closeup.png|Button Closeups]]
+#### Smartboard V1
+In the original version of the smartboard this chip can be found inside the "main" component of the board attached on the back.
 
-### LED Colors
-Button LEDs will light up to indicate the status of the board
-* Off
-    * Board is off
-* Blinking Red
-    * Board is in discovery mode, waiting to be connected
-* Red
-    * Client is connected to the board
-* Green
-    * Throw notifications are enabled
+Here you can see the location of the chip on a V1 board, marked in red:
+[[/images/v1/v1_internals_cc2541.jpg|CC2541 Chip]]
 
-### Internals
-The button is screwed into the backside of the board with two small screws. Removing those makes it possible to pull the button out. You can then also push the whole blue cylinder with the button shell out on the frontside of the board
-[[/images/button_internal_front.png|Button Inside]]
-[[/images/button_connector1.JPG|Button Connector]]
+#### Smartboard V2
+In the second version of the board, the "main" component available in `V1` no longer exist, and there are less visible electronics. But the same chip is used
 
-### Shell
-[[/images/button_shell_front.png|Button Shell Front]]
-
+Here you can see the location of the chip on a V2 board, marked in red:
+[[/images/v2/v2_internals_cc2541.jpg|CC2541 Chip]]

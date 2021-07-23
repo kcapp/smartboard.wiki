@@ -1,6 +1,42 @@
 Raw dump of board data from `bluetoothctl` can be found [here](https://github.com/kcapp/smartboard/wiki/docs/smartboard_v1_dump.txt)
 
 ## Board Info
+**Model**: B100
+
+**P/N**: 79700
+
+## Hardware
+[[/images/v1/v1_front.jpg|Smartboard Version 1]]
+[[/images/v1/v1_back.jpg|Board]]
+
+## Connectors
+Batteries and button is connected to the board via connectors as seen below
+[[/images/v1/v1_connectors.jpg|Board Connectors]]
+
+## Button
+Button consists of two red LEDs, two green LEDs, and a button. The shell also has a small magnet which allows you to magnetize the darts when inserting the tip of a dart
+[[/images/v1/v1_button_closeup.png|Button Closeups]]
+
+### LED Colors
+Button LEDs will light up to indicate the status of the board
+* Off
+    * Board is off
+* Blinking Red
+    * Board is in discovery mode, waiting to be connected
+* Red
+    * Client is connected to the board
+* Green
+    * Throw notifications are enabled
+
+### Internals
+The button is screwed into the backside of the board with two small screws. Removing those makes it possible to pull the button out. You can then also push the whole blue cylinder with the button shell out on the frontside of the board
+[[/images/v1/v1_button_internal_front.png|Button Inside]]
+[[/images/v1/v1_button_connector.jpg|Button Connector]]
+
+### Shell
+[[/images/v1/v1_button_shell_front.png|Button Shell Front]]
+
+## Software
 ```
 Device XX:XX:XX:XX:XX:XX (public)
     Name: joofunn Dartboard (B)

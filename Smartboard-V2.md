@@ -1,6 +1,37 @@
 Raw dump of board data from `bluetoothctl` can be found [here](https://github.com/kcapp/smartboard/wiki/docs/smartboard_v2_dump.txt)
 
 ## Board Info
+**Model**: BD100
+
+**P/N**: 79700
+
+## Hardware
+[[/images/v2/v2_front.png|Smartboard Version 2]]
+
+### Newer model
+[[/images/v2/v2_internals_closeup_2.png|Board V2 Internals]]
+
+### Older model
+[[/images/v2/v2_internals_closeup.png|Board V2 Internals]]
+
+## Button
+Button consist of a magnetizer to allow magnetizing the darts before throwing, a single green LED and the actual button
+[[/images/v2/v2_button_closeup.png|Button Closeups]]
+
+### LED
+* Off
+    * Board is off
+* Rapid double blink
+    * Board is in discovery mode, waiting to be connected
+    [[/images/v2/v2_button_connecting.png|Button Connecting]]
+* Solid
+    * Client is connected to the board
+    [[/images/v2/v2_button_connected.png|Button Connected]]
+* Slow long blink
+    * Throw notifications are enabled
+    [[/images/v2/v2_button_throw_enabled.png|Button Connected]]
+
+## Software
 ```
 Device XX:XX:XX:XX:XX:XX (public)
     Name: joofunn Dartboard
@@ -17,9 +48,6 @@ Device XX:XX:XX:XX:XX:XX (public)
     UUID: Unknown                   (0000fff0-0000-1000-8000-00805f9b34fb)
     Modalias: bluetooth:v000Dp0000d0110
 ```
-
-## Board
-[[/images/smartboard_v2.png|Smartboard Version 2]]
 
 ### Version
 * Firmware Version: 2.0
