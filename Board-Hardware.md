@@ -26,3 +26,16 @@ In the second version of the board, the "main" component available in `V1` no lo
 
 Here you can see the location of the chip on a V2 board, marked in red:
 [[/images/v2/v2_internals_cc2541.jpg|CC2541 Chip]]
+
+
+### Hardwiring
+Out of the box the board runs on `3xAA` batteries (`Rating: 4.5V 20mA`). What I've discoverd after using the board for a while, is that once batteries start to run low on power, the detection gets drastically reduced.
+[[/images/v2/v2_back_label.jpg|Board Power Raiting]]
+
+To circumvent this, you can hardwire the board by [unscrewing the back](https://github.com/kcapp/smartboard/wiki/Board-Hardware#teardown-all-models), cutting the `red` /`black` power wires, and solder on some longer cables. Then any AC power adapter outputting `4.5V 20mA` could be added. In our board
+
+Here is the inside of a V2 board which has longer power cable soldered on. It also has a adapter to make it easy to plug in the power adapter
+[[/images/v2/v2_internals_hardwired.jpg|Soldered on power]]
+
+Example of a power adapter which easily can power the board
+[[/images/example_power_adapter|Example External Power Adapter]]
